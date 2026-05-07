@@ -1,0 +1,7 @@
+hey i have created the e-com page athula normal ha namba order place panurom apdii and history athla vanthu complaint raise panuren and normal en la panuvom amazon la order panura apoo cancel e=return exchange puryutha atha matiri panura ethula costmer side and admi sidde vanthutu order place panathu fraud Ai vertification vechen and athula vanthutu user image and original image compare panu atha similarity scroce vwchi pathutu fraud dectetction eruka ellaya nu pathututu solurathuku pana and fraud heatmap analysis ha pana person order nraiya fraud pace hightlisgts panura matiri and home admin page la ai moving chart matiiri pani eruken vara enum en la panalam and project peru vantthtuu resolveit oneai ipoo en features la panalam and en project correct flow la eruka ellaya nu paru 
+imporvemnet features erutha solu naanuren
+
+
+#Too run the AI server 
+Step:1"C:\Users\shuru\Downloads\ResolveIt (2)\ResolveIt\Server-Backend\AI"
+Step:2 python fraud_service.py
